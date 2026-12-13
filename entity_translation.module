@@ -1329,7 +1329,7 @@ function entity_translation_field_attach_form($entity_type, $entity, &$form, &$f
           // If access is not set or is granted we check whether the user has
           // access to shared fields.
           $form[$field_name]['#access'] = (!isset($form[$field_name]['#access']) || $form[$field_name]['#access']) && ($field['translatable'] || $shared_access);
-          $form[$field_name]['#multilingual'] = (boolean) $field['translatable'];
+          $form[$field_name]['#multilingual'] = (bool) $field['translatable'];
         }
       }
     }

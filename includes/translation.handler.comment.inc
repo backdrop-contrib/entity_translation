@@ -42,6 +42,6 @@ class EntityTranslationCommentHandler extends EntityTranslationDefaultHandler {
    * @see EntityTranslationDefaultHandler::getStatus()
    */
   protected function getStatus() {
-    return (boolean) $this->entity->status;
+    return (bool) $this->entity->status;
   }
 }
